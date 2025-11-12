@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфоліо: Orto Parisi</title>
+    <!-- Підключення Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Підключення шрифту Inter --><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Встановлюємо шрифт Inter за замовчуванням */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a; /* Дуже темний фон */
+            color: #e0e0e0; /* Світло-сірий текст */
+        }
+        
+        /* Стиль для "сторінок" */
+        .page-content {
+            display: none; /* Сховуємо всі сторінки за замовчуванням */
+            animation: fadeIn 0.6s ease-in-out;
+        }
+        
+        /* Показати активну сторінку */
+        .page-content.active {
+            display: block;
+        }
+        
+        /* Анімація появи */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Стилі для навігаційних посилань */
+        .nav-link {
+            @apply px-4 py-2 text-gray-400 transition-colors duration-300 ease-in-out rounded-md;
+        }
+        
+        .nav-link:hover {
+            @apply text-white bg-gray-800;
+        }
+        
+        /* Стиль для активного посилання */
+        .nav-link.active {
+            @apply text-white bg-gray-900 font-medium;
+        }
+
+        /* Стиль для карток ароматів */
+        .fragrance-card {
+            @apply bg-gray-900 p-6 rounded-lg border border-gray-800 transition-all duration-300;
+        }
+        
+        .fragrance-card:hover {
+            @apply border-gray-600 transform -translate-y-1 shadow-lg;
+        }
+    </style>
+</head>
+<body class="bg-black min-h-screen">
+
+    <div class="container mx-auto max-w-5xl px-4 py-8">
+        
+        <!-- Навігація --><header class="mb-12">
+            <nav class="flex items-center justify-center space-x-2 sm:space-x-4 bg-black py-4 rounded-lg">
+                <a href="#home" class="nav-link active">Головна</a>
+                <a href="#philosophy" class="nav-link">Філософія</a>
+                <a href="#fragrances" class="nav-link">Аромати</a>
+                <a href="#economy" class="nav-link">Економіка</a>
+                <a href="#contact" class="nav-link">Контакти</a>
+            </nav>
+        </header>
+
+        <main>
+            <!-- ======================= --><!-- Сторінка: Головна (#home) --><!-- ======================= --><section id="home" class="page-content active text-center">
+                <h1 class="text-4xl sm:text-6xl font-bold text-white mb-4">Orto Parisi</h1>
+                <p class="text-xl sm:text-2xl text-gray-500 mb-8">Анатомія Провокації</p>
+                
+                
+                     
+                         
+                </div>
+                
+                <p class="text-gray-400 mt-8 max-w-2xl mx-auto leading-relaxed">
+                    Orto Parisi — це парфумерна філософія, створена для тих, хто не боїться бути справжнім. Аромати бренду відкривають природу людини без прикрас: силу інстинктів, пам’ять тіла, магію землі, з якої ми народжуємось і до якої повертаємось. Це дух свободи, закодований у запахах, що водночас провокують і захоплюють.
+                    <br><br>
+                    Тут кожен аромат — це історія, прожита на повну: від дикого дихання до ніжного доторку, від бунту до спокою. Orto Parisi — для тих, хто залишає по собі слід. Бо життя має пахнути голосно.
+                </p>
+            </section>
+
+            <!-- =========================== --><section id="philosophy" class="page-content">
+                <h2 class="text-3xl font-bold text-white mb-8 text-center">Філософія Бренду</h2>
+                
+                <!-- Блок 1: Загальна філософія --><div class="bg-gray-900 p-6 sm:p-8 rounded-lg border border-gray-800 mb-8">
+                    <h3 class="text-2xl font-semibold text-white mb-4">Філософія Тіла та Інстинкту</h3>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        Бренд Orto Parisi — це не просто парфумерна лінія, це філософія тіла, інстинкту, емоції, яка нагадує нам про те, що справжня людина — не стерильна, не прихована, не «зручна» для світу. Це мистецтво приймати життя у всій його відвертій тілесності.
+                    </p>
+                    <p class="text-gray-400 leading-relaxed">
+                        Створювач бренду, Алессандро Гуальтьєрі, оспівує те, що більшість прагне приховати: природність, людську недосконалість, дух і плоть, що йдуть поруч, — і, головне, пам’ять тіла. Бо саме запах — це мова, якою говорить наша підсвідомість.
+                    </p>
+                </div>
+
+                <!-- Блок 2: Метафора Саду та Кодування Життя --><div class="bg-gray-900 p-6 sm:p-8 rounded-lg border border-gray-800 mb-8">
+                    <h3 class="text-2xl font-semibold text-white mb-4">Глибинна ідея Orto Parisi</h3>
+                    
+                    <blockquote class="border-l-4 border-gray-600 pl-4 italic text-gray-300 my-4">
+                        «Тіло — це сад. Те, що ми в нього садимо — зростає і пахне».
+                        <span class="block text-sm text-gray-500 mt-1">— філософія бренду</span>
+                    </blockquote>
+
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        Назва перекладається як «Сад Парізі» — місце дитинства парфумера, сад його діда. Сад, де все справжнє: земля і піт, соки і спека, бруд під нігтями, сонце на спині, ріст життя, яке не соромиться себе.
+                    </p>
+                    <p class="text-gray-400 leading-relaxed mb-2">Це символ:</p>
+                    <ul class="list-disc list-inside text-gray-400 mb-4 pl-4">
+                        <li><span class="font-medium text-gray-300">коріння</span> — минуле</li>
+                        <li><span class="font-medium text-gray-300">паросток</span> — сьогодення</li>
+                        <li><span class="font-medium text-gray-300">плід</span> — майбутнє</li>
+                        <li><span class="font-medium text-gray-300">земля</span> — людина, з усіма її інстинктами</li>
+                    </ul>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        У цьому саду немає штучності. Є лише правда — і вона пахне.
+                    </p>
+
+                    <h3 class="text-xl font-semibold text-white mb-4">Життя, закодоване в ароматі</h3>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        Кожен аромат Orto Parisi — це фрагмент людського буття, емоція, яка має запах:
+                    </p>
+                    <ul class="list-disc list-inside text-gray-400 mb-4 pl-4">
+                        <li>народження і перший вдих</li>
+                        <li>любов і тілесне тяжіння</li>
+                        <li>бунт і свобода</li>
+                        <li>тіньові боки характеру</li>
+                        <li>старіння, пам’ять, спадок</li>
+                    </ul>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        Тут запах поту — така ж краса, як і аромат квітів, бо він говорить про життя, прожите чесно і сильно.
+                        Пахощі стають антропологією, наукою про людину:
+                    </p>
+
+                    <!-- Таблиця --><div class="overflow-x-auto">
+                        <table class="min-w-full divide-y divide-gray-700 bg-gray-800 rounded-lg">
+                            <thead class="bg-gray-700">
+                                <tr>
+                                    <th class="px-6 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Життєвий аспект</th>
+                                    <th class="px-6 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Як його втілює аромат</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-700">
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-300">Інстинкт</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-400">Нотки тіла, спека, тваринність</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-300">Пам’ять</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-400">Грубі текстури: шкіра, дим, дерево</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-300">Духовність</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-400">Ладан, вічні смоли та коріння</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-300">Енергія</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-400">Зелені, соковиті, земляні відтінки</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-300">Кохання</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-400">Пряність, тепло шкіри, глибина</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-300">Смертність</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-400">Темні, сирі ноти ґрунту і попелу</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Блок 3: Призначення та Висновок --><div class="bg-gray-900 p-6 sm:p-8 rounded-lg border border-gray-800">
+                    <p class="text-gray-400 leading-relaxed mb-6 italic">
+                        Ці аромати не ховають людину, а навпаки — оголюють.
+                    </p>
+                    
+                    <h3 class="text-2xl font-semibold text-white mb-4">Навіщо такий парфум?</h3>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        Бо є люди, які не хочуть бути приємними.
+                        Є ті, хто бажає бути справжніми, дикими, живими.
+                    </p>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        Orto Parisi створений саме для них:
+                        для тих, хто не боїться жити голосно, відчувати глибоко й залишати слід — запах присутності.
+                    </p>
+
+                    <h3 class="text-xl font-semibold text-white mb-4">В одному ароматі — вся історія людини</h3>
+                    <ul class="list-none text-gray-400 mb-4 pl-4 space-y-1">
+                        <li>від тіла до духу</li>
+                        <li>від болю до насолоди</li>
+                        <li>від землі до вічності</li>
+                    </ul>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        Це аромати, що не просто супроводжують —
+                        вони ведуть.
+                        Відкривають у тобі питання, на які відповідає лише серце.
+                        Навчають любити себе цілком: ідеї, пориви, слабкості, тепло шкіри і тінь у душі.
+                    </p>
+
+                    <h3 class="text-2xl font-semibold text-white mb-4 mt-8">Orto Parisi — це…</h3>
+                    <ul class="list-none space-y-2 text-lg">
+                        <li class="text-gray-300">Ода життю, яке пахне</li>
+                        <li class="text-gray-300">Мистецтво бути тілесним і духовним</li>
+                        <li class="text-gray-300">Запах свободи бути собою</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- ========================= --><!-- Сторінка: Аромати (#fragrances) --><!-- ========================= --><section id="fragrances" class="page-content">
+                <h2 class="text-3xl font-bold text-white mb-8 text-center">Ключові Аромати</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    
+                    <div class="fragrance-card">
+                        <h3 class="text-2xl font-semibold text-white mb-3">Megamare</h3>
+                        <p class="text-gray-400 mb-2"><span class="text-gray-200 font-medium">Ноти:</span> Морські водорості, амброксан, мускус, кедр, калон, лимон.</p>
+                        <p class="text-gray-400"><span class="text-gray-200 font-medium">Відчуття:</span> Потужний, солоний, мінеральний, йодистий. Запах мокрого каміння та безмежного океану. Абсолютний бестселер.</p>
+                    </div>
+
+                    <div class="fragrance-card">
+                        <h3 class="text-2xl font-semibold text-white mb-3">Terroni</h3>
+                        <p class="text-gray-400 mb-2"><span class="text-gray-200 font-medium">Ноти:</span> Землисті ноти, дим, коріння, вулканічний попіл, ветивер.</p>
+                        <p class="text-gray-400"><span class="text-gray-200 font-medium">Відчуття:</span> Гаряча, випалена сонцем земля, дим від вулкана. Сухий, потужний та мінеральний.</p>
+                    </div>
+
+                    <div class="fragrance-card">
+                        <h3 class="text-2xl font-semibold text-white mb-3">Stercus</h3>
+                        <p class="text-gray-400 mb-2"><span class="text-gray-200 font-medium">Ноти:</span> Шкіра, тютюн, дим, мускус, кастореум, удова деревина.</p>
+                        <p class="text-gray-400"><span class="text-gray-200 font-medium">Відчуття:</span> Теплий, димний, тваринно-шкіряний аромат. Затишний, але з "брудною" родзинкою.</p>
+                    </div>
+                    
+                    <div class="fragrance-card">
+                        <h3 class="text-2xl font-semibold text-white mb-3">Bergamask</h3>
+                        <p class="text-gray-400 mb-2"><span class="text-gray-200 font-medium">Ноти:</span> Бергамот, мускус, сандал.</p>
+                        <p class="text-gray-400"><span class="text-gray-200 font-medium">Відчуття:</span> Вибух свіжого бергамоту, що трансформується у щільну, "брудну" мускусну базу.</p>
+                    </div>
+
+                    <div class="fragrance-card">
+                        <h3 class="text-2xl font-semibold text-white mb-3">Seminalis</h3>
+                        <p class="text-gray-400 mb-2"><span class="text-gray-200 font-medium">Ноти:</span> Анімалістичні ноти, мускус, молоко, мигдаль, альдегіди.</p>
+                        <p class="text-gray-400"><span class="text-gray-200 font-medium">Відчуття:</span> Дуже тілесний, теплий, солодкуватий, лактонний (молочний) аромат. Інтимний та обволікаючий.</p>
+                    </div>
+
+                    <div class="fragrance-card">
+                        <h3 class="text-2xl font-semibold text-white mb-3">Cuoium</h3>
+                        <p class="text-gray-400 mb-2"><span class="text-gray-200 font-medium">Ноти:</span> Шкіра, дим, лабданум, тваринні ноти, ладан.</p>
+                        <p class="text-gray-400"><span class="text-gray-200 font-medium">Відчуття:</span> Брутальна, димна, просмолена шкіряна куртка. Стара, але доглянута шкіра.</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- ========================= --><!-- Сторінка: Економіка (#economy) --><!-- ========================= --><section id="economy" class="page-content">
+                <h2 class="text-3xl font-bold text-white mb-8 text-center">Економіка Бренду</h2>
+
+                <!-- Блок 1 --><div class="bg-gray-900 p-6 sm:p-8 rounded-lg border border-gray-800 mb-8">
+                    <h3 class="text-2xl font-semibold text-white mb-4">1. Позиція на ринку — ніша преміум-арт-парфумерії</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Orto Parisi займає чітко визначену нішу «луксової андерграундної» парфумерії: малі тиражі, витончені екстракти, сильний художній меседж і цілеспрямована робота з аудиторією колекціонерів і поціновувачів. Така позиція дозволяє бренду конкурувати не за обсягами продажів, а за маржинальністю, впливом і впізнаваністю у вузьких колах.
+                    </p>
+                </div>
+
+                <!-- Блок 2 --><div class="bg-gray-900 p-6 sm:p-8 rounded-lg border border-gray-800 mb-8">
+                    <h3 class="text-2xl font-semibold text-white mb-4">2. Конкурентні переваги</h3>
+                    <ul class="list-disc list-inside text-gray-400 space-y-3">
+                        <li>
+                            <span class="font-medium text-gray-300">Унікальний авторський почерк («The Nose» — Alessandro Gualtieri):</span> Ім’я парфумера — це ключовий актив: репутація творця Nasomatto і «контркультурна» естетика залучають лояльну аудиторію, готову платити премію за авторство.
+                        </li>
+                        <li>
+                            <span class="font-medium text-gray-300">Сильний брендовий наратив і storytelling:</span> Ідея «саду Парізі», тілесності й природності перетворюється на продуктову стратегію — це створює емоційну прив’язку споживача до бренду.
+                        </li>
+                        <li>
+                            <span class="font-medium text-gray-300">Обмежені тиражі і контроль дистрибуції:</span> Лімітовані релізи й вибіркова присутність у спеціалізованих бутиках (Nose, La Parfumerie тощо) підвищують сприйняту цінність і дозволяють утримувати високі ціни.
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Блок 3 --><div class="bg-gray-900 p-6 sm:p-8 rounded-lg border border-gray-800 mb-8">
+                    <h3 class="text-2xl font-semibold text-white mb-4">3. Економічні «прориви» та інновації</h3>
+                    <ul class="list-disc list-inside text-gray-400 space-y-3">
+                        <li>
+                            <span class="font-medium text-gray-300">Рефреймінг запахів тіла як цінного активу:</span> Orto Parisi зробив із «тілесних», інколи «відштовхуючих» нот тренд у мистецькій парфумерії — це інтелектуальний продукт, що відкрив новий попит у сегменті авангардної ніші.
+                        </li>
+                        <li>
+                            <span class="font-medium text-gray-300">Продуктова інновація — концентровані екстракти та нестандартні композиції:</span> Високі концентрації й нестандартні нішові акценти дають клієнтам унікальний досвід, що тяжіє до повторних покупок і «колекціонування».
+                        </li>
+                        <li>
+                            <span class="font-medium text-gray-300">Використання культурного капіталу засновника:</span> Особистість Гуальтьєрі працює як маркетинговий двигун — інтерв’ю, події з «nose community» і колаборації підсилюють попит без великих рекламних бюджетів.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Блок 4 --><div class="bg-gray-900 p-6 sm:p-8 rounded-lg border border-gray-800 mb-8">
+                    <h3 class="text-2xl font-semibold text-white mb-4">4. Комерційна модель і рентабельність</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Orto Parisi базується на класичній для ніші моделі: низький обсяг — висока ціна — висока маржа. Контроль дистрибуції (авторизовані бутики, офіційний інтернет-магазин) мінімізує ценові війни, а преміальність позиції забезпечує стійку маржинальність. Через це бренд не потребує масових продажів, щоби бути економічно успішним у своїй ніші.
+                    </p>
+                </div>
+
+                <!-- Блок 5 --><div class="bg-gray-900 p-6 sm:p-8 rounded-lg border border-gray-800 mb-8">
+                    <h3 class="text-2xl font-semibold text-white mb-4">5. Канали збуту та географічний вплив</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Бренд присутній у вибраних рітейлерах Європи та Північної Америки, має офіційний e-commerce та працює з б’юті-бутиками й нішевими продавцями. Така розгалужена, але вибіркова мережа дозволяє поєднати ексклюзивність із доступністю для цільової аудиторії.
+                    </p>
+                </div>
+
+                <!-- Блок 6 --><div class="bg-gray-900 p-6 sm:p-8 rounded-lg border border-gray-800 mb-8">
+                    <h3 class="text-2xl font-semibold text-white mb-4">6. Ризики та виклики</h3>
+                    <ul class="list-disc list-inside text-gray-400 space-y-3">
+                        <li>
+                            <span class="font-medium text-gray-300">Обмежена масштабованість:</span> Нішевість — двосічна зброя: з одного боку — престиж, з іншого — обмежений потенціал для масштабного зростання.
+                        </li>
+                        <li>
+                            <span class="font-medium text-gray-300">Залежність від персоналії засновника:</span> Сильний бренд-Нос є активом, але одночасно ризиком: зміни в репутації або залученість Гуальтьєрі можуть вплинути на попит.
+                        </li>
+                        <li>
+                            <span class="font-medium text-gray-300">Канібалізація в ніші:</span> Зростання кількості «концептуальних» нішевих брендів підвищує конкуренцію за увагу колекціонерів.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Блок 7 --><div class="bg-gray-900 p-6 sm:p-8 rounded-lg border border-gray-800 mb-8">
+                    <h3 class="text-2xl font-semibold text-white mb-4">7. Довгострокова стійкість та потенціал росту</h3>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        Orto Parisi має міцний потенціал зростання в рамках своєї ніші — через:
+                    </p>
+                    <ul class="list-disc list-inside text-gray-400 mb-4 pl-4 space-y-2">
+                        <li>розвиток обмежених ліній (колекційні релізи),</li>
+                        <li>підсилення D2C-каналу і міжнародного e-commerce,</li>
+                        <li>стратегічні колаборації з арт-проєктами і галереями, що підсилюють культурний капітал бренду.</li>
+                    </ul>
+                    <p class="text-gray-400 leading-relaxed">
+                        З огляду на тренд на персоналізацію розкоші, готовність платити за унікальний досвід і зростання ринку нішевої парфумерії, Orto Parisi може нарощувати прибутковість, не втрачаючи автентичності.
+                    </p>
+                </div>
+
+                <!-- Блок 8 --><div class="bg-gray-900 p-6 sm:p-8 rounded-lg border border-gray-800 mb-8">
+                    <h3 class="text-2xl font-semibold text-white mb-4">8. Висновок — чому Orto Parisi «виграє» економічно</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Orto Parisi поєднує мистецьку автентичність, сильний персональний бренд творця, стриману дистрибуцію та високомаржинну продуктову модель. У підсумку бренд реалізував успішну економічну формулу для нішевого ринку: не бути найбільшим — бути найжаданішим для своєї аудиторії. Це дає йому високу конкурентоспроможність у преміум-сегменті та дозволяє генерувати стабільну доходність без потреби у масовому ринку.
+                    </p>
+                </div>
+
+                <!-- Рекомендації --><div class="bg-gray-900 p-6 sm:p-8 rounded-lg border border-gray-800 mb-8">
+                    <h3 class="text-2xl font-semibold text-white mb-4">Рекомендації (коротко)</h3>
+                    <ul class="list-disc list-inside text-gray-400 pl-4 space-y-2">
+                        <li>Посилити D2C-продажі (персоналізований e-commerce, лімітовані підписки) — підвищить маржу.</li>
+                        <li>Кураторські колаборації з арт-просторами й готелями для зміцнення культурного капіталу.</li>
+                        <li>Зберегти ексклюзивність — дбайливо масштабувати асортимент без втрати авторського почерку.</li>
+                    </ul>
+                </div>
+
+                <!-- Джерела --><div class="bg-gray-900 p-6 sm:p-8 rounded-lg border border-gray-800 mb-8">
+                    <h3 class="text-2xl font-semibold text-white mb-4">Джерела (використані в аналізі)</h3>
+                    <ul class="list-disc list-inside text-gray-500 text-sm pl-4 space-y-1">
+                        <li>Офіційний сайт Orto Parisi (біографія, дистрибуція, e-commerce). (Orto Parisi)</li>
+                        <li>Профіль на Fragrantica — позиціонування та відгуки нішевої спільноти. (Fragrantica)</li>
+                        <li>Golden / брендові довідки — рік заснування, основна інформація. (Golden)</li>
+                        <li>Інтерв’ю та медіа (Wallpaper, Gafencu) — репутація засновника і творчі підходи. (Wallpaper*)</li>
+                    </ul>
+                </div>
+            </section>
+            
+            <!-- ======================== --><!-- Сторінка: Контакти (#contact) --><!-- ======================== --><section id="contact" class="page-content">
+                <h2 class="text-3xl font-bold text-white mb-8 text-center">Контакти</h2>
+                
+                <div class="text-center max-w-lg mx-auto bg-gray-900 p-8 rounded-lg border border-gray-800">
+                    <p class="text-gray-400 mb-4">
+                        Це демонстраційний сайт-портфоліо, створений для ілюстрації. 
+                        Для зв'язку з офіційним брендом Orto Parisi, будь ласка, відвідайте їхній офіційний веб-сайт.
+                    </p>
+                    
+                    <form action="#" method="POST" class="mt-6 text-left space-y-4">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-300">Ваше ім'я</label>
+                            <input type="text" id="name" class="mt-1 block w-full bg-gray-800 border-gray-700 rounded-md p-2 text-gray-200 focus:ring-gray-500 focus:border-gray-500">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-300">Email</label>
+                            <input type="email" id="email" class="mt-1 block w-full bg-gray-800 border-gray-700 rounded-md p-2 text-gray-200 focus:ring-gray-500 focus:border-gray-500">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-300">Повідомлення</label>
+                            <textarea id="message" rows="4" class="mt-1 block w-full bg-gray-800 border-gray-700 rounded-md p-2 text-gray-200 focus:ring-gray-500 focus:border-gray-500"></textarea>
+                        </div>
+                        <div class="text-right">
+                            <button type="submit" class="inline-flex justify-center py-2 px-6 border border-transparent shadow-sm text-sm font-medium rounded-md text-white bg-gray-700 hover:bg-gray-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-500 transition-colors">
+                                Надіслати
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Футер --><footer class="text-center text-gray-600 text-sm py-8 mt-12 border-t border-gray-900">
+        <p>&copy; 2025. Демонстраційний сайт. Дизайн натхненний Orto Parisi.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navLinks = document.querySelectorAll('.nav-link');
+            const pages = document.querySelectorAll('.page-content');
+
+            function showPage(pageId) {
+                // Сховуємо всі сторінки
+                pages.forEach(page => {
+                    page.classList.remove('active');
+                });
+                
+                // Оновлюємо активне посилання в навігації
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${pageId}`) {
+                        link.classList.add('active');
+                    }
+                });
+
+                // Показуємо потрібну сторінку
+                const activePage = document.getElementById(pageId);
+                if (activePage) {
+                    activePage.classList.add('active');
+                }
+            }
+
+            // Встановлюємо початкову сторінку (Головна)
+            showPage('home');
+
+            // Додаємо обробники кліків для навігації
+            navLinks.forEach(link => {
+                link.addEventListener('click', (event) => {
+                    event.preventDefault(); // Запобігаємо стандартному переходу по якорю
+                    const pageId = link.getAttribute('href').substring(1); // Отримуємо id (без #)
+                    showPage(pageId);
+                    // Плавно прокручуємо до верху сторінки
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
